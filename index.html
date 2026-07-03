@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2 class="logo">Company</h2>
+
+        <ul class="menu">
+            <li><a href="#">🏠 Dashboard</a></li>
+            <li><a href="#">📊 Analytics</a></li>
+            <li><a href="#">📦 Products</a></li>
+            <li><a href="#">👥 Customers</a></li>
+            <li><a href="#">💬 Messages</a></li>
+            <li><a href="#">⚙️ Settings</a></li>
+            <li><a href="#">🚪 Logout</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <!-- Navbar -->
+        <nav class="navbar">
+
+            <div class="nav-left">
+                <button class="menu-btn">☰</button>
+                <input type="text" placeholder="Search..." class="search-box">
+            </div>
+
+            <div class="nav-right">
+                <span class="notification">🔔</span>
+
+                <div class="profile">
+                    <img src="microsoft.jpg" alt="Profile">
+                    <span>Welcome</span>
+                </div>
+            </div>
+
+        </nav>
+
+        <!-- Dashboard Content -->
+        <section class="content" id="Dashboard">
+            
+
+            <h1>Dashboard</h1>
+            <p>Welcome to my company</p>
+            </section>
+
+            <!-- Cards -->
+            <div class="cards" id="cards">
+
+                <div class="card">
+                    <h3>Total Revenue</h3>
+                    <h2>$24,500</h2>
+                    <p>+12% this month</p>
+                </div>
+
+                <div class="card">
+                    <h3>Total Sales</h3>
+                    <h2>1,250</h2>
+                    <p>+8% this month</p>
+                </div>
+
+                <div class="card">
+                    <h3>Customers</h3>
+                    <h2>890</h2>
+                    <p>+15 New Today</p>
+                </div>
+
+                <div class="card">
+                    <h3>Orders</h3>
+                    <h2>320</h2>
+                    <p>25 Pending</p>
+                </div>
+
+            </div>
+
+            <!-- Charts -->
+            <div class="charts" id="charts">
+
+                <div class="chart-box">
+                    <h2>Revenue Overview</h2>
+                    <canvas id="revenueChart"></canvas>
+                </div>
+
+                <div class="chart-box">
+                    <h2>Sales Analytics</h2>
+                    <canvas id="salesChart"></canvas>
+                </div>
+
+            </div>
+
+            <!-- Table -->
+            <div class="table-container" id="orders">
+
+                <h2>Recent Orders</h2>
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Customer</th>
+                            <th>Product</th>
+                            <th>Status</th>
+                            <th>Amount</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>#1003</td>
+                            <td>John Smith</td>
+                            <td>Laptop</td>
+                            <td><span class="completed">Completed</span></td>
+                            <td>$1200</td>
+                        </tr>
+
+                        <tr>
+                            <td>#1004</td>
+                            <td>Michael</td>
+                            <td>Headphones</td>
+                            <td><span class="pending">Pending</span></td>
+                            <td>$250</td>
+                        </tr>
+
+                        <tr>
+                            <td>#1005</td>
+                            <td>David</td>
+                            <td>Keyboard</td>
+                            <td><span class="completed">Completed</span></td>
+                            <td>$90</td>
+                        </tr>
+
+                        <tr>
+                            <td>#1006</td>
+                            <td>Burneal</td>
+                            <td>Mouse</td>
+                            <td><span class="cancelled">Cancelled</span></td>
+                            <td>$40</td>
+                        </tr>
+
+                        <tr>
+                            <td>#1007</td>
+                            <td>Jhonson</td>
+                            <td>Monitor</td>
+                            <td><span class="pending">Pending</span></td>
+                            <td>$450</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
